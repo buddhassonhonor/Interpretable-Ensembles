@@ -1,0 +1,1 @@
+{"run_id": "milp_n100_solver_rc", "config": {"seed": 11, "datasets": 5, "n_features": 8, "n_samples": 100, "n_test": 2000, "k_true": 3, "max_k": 9, "bootstraps": 0}, "summary": {}, "ready": true, "results_path": "exp/milp_synth_results_d8_n100_robustcurve.jsonl", "run_summary_path": "exp/milp_synth_summary_d8_n100.json"}

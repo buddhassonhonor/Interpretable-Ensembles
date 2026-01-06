@@ -1,0 +1,15 @@
+[
+  {
+    "n": 100,
+    "k_true": 3,
+    "runs": 5,
+    "avg_selected_size": 2.6,
+    "ci_selected_size": 0.784,
+    "avg_train_acc": 1.0,
+    "ci_train_acc": 0.0,
+    "avg_test_acc": 1.0,
+    "ci_test_acc": 0.0,
+    "avg_runtime_sec": 0.025404239995987156,
+    "ci_runtime_sec": 0.0016321068630237483
+  }
+]

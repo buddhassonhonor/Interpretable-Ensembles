@@ -1,0 +1,49 @@
+# Standard Python ignores
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+.venv
+env/
+venv/
+
+# Standard LaTeX ignores (build files)
+*.aux
+*.bbl
+*.blg
+*.idx
+*.ind
+*.lof
+*.lot
+*.out
+*.toc
+*.acn
+*.acr
+*.alg
+*.glg
+*.glo
+*.gls
+*.ist
+*.fls
+*.log
+*.fdb_latexmk
+*.synctex.gz
+*.pdf
+
+# 1. Ignore everything at the root level (including .tex, .bib, .md, images)
+/*
+
+# 2. Specifically exclude images from subfolders if any
+**/*.png
+**/*.jpg
+**/*.jpeg
+
+# 3. Whitelist ONLY the exp folder and its contents
+!/exp/
+!/exp/**
+
+# 4. Whitelist the .gitignore itself
+!/.gitignore
+!/main.tex
+!/references.bib

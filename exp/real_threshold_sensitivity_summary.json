@@ -1,0 +1,27 @@
+[
+  {
+    "threshold": 0.7,
+    "feasible_datasets": 6,
+    "avg_stability": 0.9288888888888889
+  },
+  {
+    "threshold": 0.75,
+    "feasible_datasets": 6,
+    "avg_stability": 0.8315555555555556
+  },
+  {
+    "threshold": 0.8,
+    "feasible_datasets": 6,
+    "avg_stability": 0.7206613756613757
+  },
+  {
+    "threshold": 0.85,
+    "feasible_datasets": 4,
+    "avg_stability": 0.5342777777777777
+  },
+  {
+    "threshold": 0.9,
+    "feasible_datasets": 2,
+    "avg_stability": 0.6549999999999999
+  }
+]
